@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Eventos e DOM · Web Development Labs</title>
+    <meta name="description" content="Some valores, altere o fundo e controle as etapas de um convite interativo.">
+    <link rel="icon" type="image/svg+xml" href="../assets/labs.svg">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/atividades.css">
+    <script src="../js/tema.js" defer></script>
+    <script src="../js/dom.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="top">
+      <div class="wrap row">
+        <a class="brand" href="../index.html">
+          <img src="../assets/labs.svg" alt="" width="37" height="37">
+          <span>Web Development <b>Labs</b></span>
+        </a>
+        <div class="tools">
+          <a class="author" href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <button type="button" id="tema" aria-label="Tema escuro" aria-pressed="false"><svg class="icon moon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 13A9 9 0 0 1 11 3 9 9 0 1 0 21 13Z"/></svg><svg class="icon sun" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M19 5l-1.5 1.5m-11 11L5 19m12.5-1.5L19 19"/></svg></button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap lab dom" id="conteudo">
+      <a class="back" href="../index.html"><svg class="icon back" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 12H3l7-7m0 14-7-7"/></svg> Voltar ao catálogo</a>
+      <header class="intro">
+        <div class="meta"><span class="tag javascript">JavaScript</span> Básico</div>
+        <h1>Eventos e DOM</h1>
+        <p>Some valores, altere o fundo e controle as etapas de um convite interativo.</p>
+      </header>
+      <div class="duo">
+        <section class="panel stack" id="soma">
+          <h2>Dois números e um evento</h2>
+          <p>O evento <code>submit</code> lê os campos como números e atualiza o resultado sem recarregar a página.</p>
+          <form class="stack">
+            <div class="duo">
+              <label>Primeiro valor<input type="number" step="any" required id="a" value="2"></label>
+              <label>Segundo valor<input type="number" step="any" required id="b" value="5"></label>
+            </div>
+            <div class="actions">
+              <button>Somar</button>
+              <button type="button" class="secondary" aria-pressed="false" id="fundo">Mudar fundo</button>
+            </div>
+            <output class="result" id="resposta" for="a b">Aguardando a soma</output>
+          </form>
+        </section>
+        <section class="panel stack">
+          <h2>O convite</h2>
+          <p>Uma lista guarda as etapas. A cada clique, o JavaScript troca o texto e a expressão do personagem.</p>
+          <div class="invitation">
+            <div id="rosto" aria-hidden="true">(^‿^)</div>
+            <strong id="pergunta" role="status"></strong>
+          </div>
+          <div class="actions">
+            <button id="sim" type="button">Sim</button>
+            <button id="nao" type="button" class="secondary">Não</button>
+            <button id="reiniciar" type="button" class="secondary">Reiniciar</button>
+          </div>
+          <p>Para explorar as quatro etapas da brincadeira, escolha “Não” até o final.</p>
+        </section>
+      </div>
+      <nav class="related row" aria-label="Atividades">
+        <a href="../index.html"><svg class="icon back" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 12H3l7-7m0 14-7-7"/></svg> Catálogo</a>
+        <a href="logica.html">Lógica e decisões <svg class="icon right" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M3 12h18l-7-7m0 14 7-7"/></svg></a>
+      </nav>
+    </main>
+    <footer class="wrap row">
+      <span>ADS · Faculdade SENAI</span>
+      <a href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </footer>
+  </body>
+</html>

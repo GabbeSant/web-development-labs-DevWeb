@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Formulários · Web Development Labs</title>
+    <meta name="description" content="Combine campos, valide escolhas e veja quais dados o formulário reúne.">
+    <link rel="icon" type="image/svg+xml" href="../assets/labs.svg">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/atividades.css">
+    <script src="../js/tema.js" defer></script>
+    <script src="../js/formularios.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="top">
+      <div class="wrap row">
+        <a class="brand" href="../index.html">
+          <img src="../assets/labs.svg" alt="" width="37" height="37">
+          <span>Web Development <b>Labs</b></span>
+        </a>
+        <div class="tools">
+          <a class="author" href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <button type="button" id="tema" aria-label="Tema escuro" aria-pressed="false"><svg class="icon moon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 13A9 9 0 0 1 11 3 9 9 0 1 0 21 13Z"/></svg><svg class="icon sun" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M19 5l-1.5 1.5m-11 11L5 19m12.5-1.5L19 19"/></svg></button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap lab formularios" id="conteudo">
+      <a class="back" href="../index.html"><svg class="icon back" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 12H3l7-7m0 14-7-7"/></svg> Voltar ao catálogo</a>
+      <header class="intro">
+        <div class="meta"><span class="tag html">HTML</span> Básico</div>
+        <h1>Formulários</h1>
+        <p>Combine campos, valide escolhas e veja quais dados o formulário reúne.</p>
+      </header>
+      <form class="split" autocomplete="off" method="dialog">
+        <section class="panel stack">
+          <h2>Preferências</h2>
+          <p>Use dados fictícios. Nome, sobrenome e tecnologia são obrigatórios. A simulação fica nesta página.</p>
+          <div class="duo">
+            <label>Nome<input name="Nome" maxlength="40" required pattern=".*\S.*" title="Digite um nome."></label>
+            <label>Sobrenome<input name="Sobrenome" maxlength="40" required pattern=".*\S.*" title="Digite um sobrenome."></label>
+          </div>
+          <fieldset>
+            <legend>Tecnologia favorita</legend>
+            <div class="actions">
+              <label class="check"><input type="radio" name="Tecnologia" value="HTML" required> HTML</label>
+              <label class="check"><input type="radio" name="Tecnologia" value="CSS" required> CSS</label>
+              <label class="check"><input type="radio" name="Tecnologia" value="JavaScript" required> JavaScript</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Veículos de interesse</legend>
+            <div class="actions">
+              <label class="check"><input type="checkbox" name="Veículos" value="Fusca"> Fusca</label>
+              <label class="check"><input type="checkbox" name="Veículos" value="Bugatti"> Bugatti</label>
+              <label class="check"><input type="checkbox" name="Veículos" value="Ferrari"> Ferrari</label>
+            </div>
+          </fieldset>
+          <label>Marca preferida
+            <select name="Marca"><option>Fiat</option><option>BMW</option><option selected>Volvo</option></select>
+          </label>
+          <label>Outras marcas · seleção múltipla
+            <select name="Outras marcas" multiple size="3"><option>Fiat</option><option>BMW</option><option>Volvo</option></select>
+          </label>
+          <small>Em um computador, use Ctrl ou Cmd para escolher mais de uma opção.</small>
+        </section>
+        <section class="panel stack">
+          <h2>Detalhes da escolha</h2>
+          <div class="duo">
+            <label>Cor<input type="color" name="Cor" value="#4647d6"></label>
+            <label>Data<input type="date" name="Data"></label>
+          </div>
+          <label>Interesse · <span id="nivel">50</span>%
+            <input type="range" name="Interesse" min="0" max="100" value="50">
+          </label>
+          <label>Arquivo de teste<input type="file" id="arquivo"></label>
+          <small>Exibimos apenas se houve seleção, sem ler o arquivo.</small>
+          <label>Observações<textarea rows="3" name="Observações" maxlength="300"></textarea></label>
+          <div class="actions">
+            <button>Ver dados</button>
+            <button type="reset" class="secondary">Limpar</button>
+          </div>
+          <pre id="dados" tabindex="-1" hidden></pre>
+        </section>
+      </form>
+      <nav class="related row" aria-label="Atividades">
+        <a href="../index.html"><svg class="icon back" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 12H3l7-7m0 14-7-7"/></svg> Catálogo</a>
+        <a href="texto.html">Estrutura e texto <svg class="icon right" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M3 12h18l-7-7m0 14 7-7"/></svg></a>
+      </nav>
+    </main>
+    <footer class="wrap row">
+      <span>ADS · Faculdade SENAI</span>
+      <a href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </footer>
+  </body>
+</html>

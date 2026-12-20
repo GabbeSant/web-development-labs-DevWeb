@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Laços e funções · Web Development Labs</title>
+    <meta name="description" content="Percorra arrays e objetos, converta temperaturas e teste funções de retorno.">
+    <link rel="icon" type="image/svg+xml" href="../assets/labs.svg">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/atividades.css">
+    <script src="../js/tema.js" defer></script>
+    <script src="../js/lacos.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="top">
+      <div class="wrap row">
+        <a class="brand" href="../index.html">
+          <img src="../assets/labs.svg" alt="" width="37" height="37">
+          <span>Web Development <b>Labs</b></span>
+        </a>
+        <div class="tools">
+          <a class="author" href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <button type="button" id="tema" aria-label="Tema escuro" aria-pressed="false"><svg class="icon moon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 13A9 9 0 0 1 11 3 9 9 0 1 0 21 13Z"/></svg><svg class="icon sun" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M19 5l-1.5 1.5m-11 11L5 19m12.5-1.5L19 19"/></svg></button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap lab lacos" id="conteudo">
+      <a class="back" href="../index.html"><svg class="icon back" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 12H3l7-7m0 14-7-7"/></svg> Voltar ao catálogo</a>
+      <header class="intro">
+        <div class="meta"><span class="tag javascript">JavaScript</span> Intermediário</div>
+        <h1>Laços e funções</h1>
+        <p>Percorra arrays e objetos, converta temperaturas e teste funções de retorno.</p>
+      </header>
+      <div class="duo">
+        <section class="panel stack">
+          <h2>Percorrer dados</h2>
+          <p>O <code>for</code> começa no índice escolhido e vai até o último carro. O primeiro índice é zero.</p>
+          <pre>["Volvo", "Ford", "BMW", "Ferrari"]</pre>
+          <label>Índice inicial
+            <select id="inicio">
+              <option>0</option>
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+            </select>
+          </label>
+          <output class="result" id="carros" for="inicio"></output>
+          <h3>Propriedades com for…in</h3>
+          <label class="check"><input type="checkbox" id="ocultar" checked> Pular a propriedade sobrenome</label>
+          <pre id="pessoa"></pre>
+        </section>
+        <section class="panel stack">
+          <h2>Calcular com funções</h2>
+          <form class="stack">
+            <label>Temperatura em °F<input id="temp" type="number" value="78" required step="any" min="-10000" max="10000"></label>
+            <label>Valores para somar com for…of<input id="lista" value="1 2 3" required maxlength="120" aria-describedby="ajuda"></label>
+            <small id="ajuda">Separe os números com espaços. Uma função anônima também multiplica os dois primeiros, se houver pelo menos dois.</small>
+            <label>Entrada do callback<input id="entrada" type="number" value="4" required step="any"></label>
+            <p>A função chama uma resposta de sucesso para valores menores que 10 e uma de erro para os demais.</p>
+            <button>Calcular</button>
+            <pre id="calculos" role="status"></pre>
+          </form>
+        </section>
+      </div>
+      <nav class="related row" aria-label="Atividades">
+        <a href="../index.html"><svg class="icon back" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 12H3l7-7m0 14-7-7"/></svg> Catálogo</a>
+        <a href="json.html">Catálogo de ativos <svg class="icon right" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M3 12h18l-7-7m0 14 7-7"/></svg></a>
+      </nav>
+    </main>
+    <footer class="wrap row">
+      <span>ADS · Faculdade SENAI</span>
+      <a href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </footer>
+  </body>
+</html>

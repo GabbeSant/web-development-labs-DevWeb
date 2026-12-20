@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Imagens e links · Web Development Labs</title>
+    <meta name="description" content="Redimensione uma ilustração, teste links e veja uma página dentro de outra.">
+    <link rel="icon" type="image/svg+xml" href="../assets/labs.svg">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/atividades.css">
+    <script src="../js/tema.js" defer></script>
+    <script src="../js/midia.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="top">
+      <div class="wrap row">
+        <a class="brand" href="../index.html">
+          <img src="../assets/labs.svg" alt="" width="37" height="37">
+          <span>Web Development <b>Labs</b></span>
+        </a>
+        <div class="tools">
+          <a class="author" href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <button type="button" id="tema" aria-label="Tema escuro" aria-pressed="false"><svg class="icon moon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 13A9 9 0 0 1 11 3 9 9 0 1 0 21 13Z"/></svg><svg class="icon sun" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M19 5l-1.5 1.5m-11 11L5 19m12.5-1.5L19 19"/></svg></button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap lab midia" id="conteudo">
+      <a class="back" href="../index.html"><svg class="icon back" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 12H3l7-7m0 14-7-7"/></svg> Voltar ao catálogo</a>
+      <header class="intro">
+        <div class="meta"><span class="tag html">HTML</span> Básico</div>
+        <h1>Imagens e links</h1>
+        <p>Redimensione uma ilustração, teste links e veja uma página dentro de outra.</p>
+      </header>
+      <div class="split">
+        <section class="panel stack">
+          <h2>Uma imagem, dois formatos</h2>
+          <p>O elemento <code>picture</code> alterna a composição a partir de 650 px de largura da janela. Use o controle para mudar só o tamanho da ilustração.</p>
+          <label>Largura da imagem · <span id="largura">100</span>%
+            <input id="escala" type="range" min="35" value="100" max="100">
+          </label>
+          <figure>
+            <a href="../index.html" aria-label="Voltar ao catálogo pela imagem">
+              <picture>
+                <source media="(min-width: 650px)" srcset="../assets/camadas.svg">
+                <img id="ilustracao" src="../assets/labs.svg" alt="Marca do laboratório de desenvolvimento web">
+              </picture>
+            </a>
+            <figcaption id="fonte"></figcaption>
+          </figure>
+        </section>
+        <section class="panel stack">
+          <h2>Links e conteúdo incorporado</h2>
+          <p>A ilustração é um link local. O <a href="https://github.com/GabbeSant" target="_blank" rel="noopener noreferrer">perfil do autor (nova aba)</a> é um link externo.</p>
+          <p>O <code>iframe</code> abaixo incorpora uma página HTML local com texto e imagem.</p>
+          <iframe title="Exemplo de documento com uma ilustração de formulário" sandbox="allow-same-origin" srcdoc="&lt;!doctype html&gt;&lt;html lang='pt-BR'&gt;&lt;meta charset='utf-8'&gt;&lt;title&gt;Cartaz&lt;/title&gt;&lt;body style='text-align:center;background:#dbf5ee;color:#172039;font:1rem system-ui'&gt;&lt;img src='../assets/formularios.svg' width='165' alt='Formulário com caixa de seleção'&gt;&lt;p&gt;Minha primeira página&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+          <details>
+            <summary>Quais metadados esta página usa?</summary>
+            <p id="metadados"></p>
+          </details>
+        </section>
+      </div>
+      <nav class="related row" aria-label="Atividades">
+        <a href="../index.html"><svg class="icon back" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 12H3l7-7m0 14-7-7"/></svg> Catálogo</a>
+        <a href="formularios.html">Formulários <svg class="icon right" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M3 12h18l-7-7m0 14 7-7"/></svg></a>
+      </nav>
+    </main>
+    <footer class="wrap row">
+      <span>ADS · Faculdade SENAI</span>
+      <a href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </footer>
+  </body>
+</html>

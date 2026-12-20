@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+node_modules/
+.env
+.env.*
+*.log
+*.tmp
+*.swp
+playwright-report/
+test-results/

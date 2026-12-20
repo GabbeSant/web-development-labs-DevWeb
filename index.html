@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Laboratório web · Web Development Labs</title>
+    <meta name="description" content="Atividades práticas de HTML, CSS e JavaScript da graduação em ADS na Faculdade SENAI.">
+    <link rel="icon" type="image/svg+xml" href="assets/labs.svg">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/catalogo.css">
+    <script src="js/tema.js" defer></script>
+    <script src="js/catalogo.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="top">
+      <div class="wrap row">
+        <a class="brand" href="index.html">
+          <img src="assets/labs.svg" alt="" width="37" height="37">
+          <span>Web Development <b>Labs</b></span>
+        </a>
+        <div class="tools">
+          <a class="author" href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <button type="button" id="tema" aria-label="Tema escuro" aria-pressed="false"><svg class="icon moon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 13A9 9 0 0 1 11 3 9 9 0 1 0 21 13Z"/></svg><svg class="icon sun" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M19 5l-1.5 1.5m-11 11L5 19m12.5-1.5L19 19"/></svg></button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap catalog" id="conteudo">
+      <section class="hero" aria-labelledby="titulo">
+        <div>
+          <p class="kicker">ADS <span>/</span> Faculdade SENAI</p>
+          <h1 id="titulo">Laboratório <em>web.</em></h1>
+          <p>Atividades interativas para explorar os fundamentos de HTML, CSS e JavaScript no navegador.</p>
+        </div>
+        <img src="assets/camadas.svg" alt="" width="432" height="232">
+      </section>
+      <section aria-label="Catálogo de atividades">
+        <div class="toolbar row">
+          <div class="filters" role="group" aria-label="Filtrar por tecnologia principal">
+            <button type="button" data-filter="" aria-pressed="true">Todas <span></span></button>
+            <button type="button" data-filter="HTML" aria-pressed="false">HTML <span></span></button>
+            <button type="button" data-filter="CSS" aria-pressed="false">CSS <span></span></button>
+            <button type="button" data-filter="JavaScript" aria-pressed="false">JavaScript <span></span></button>
+          </div>
+          <label class="search">
+            <svg class="icon search" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
+            <span class="visually-hidden">Buscar atividade</span>
+            <input type="search" id="busca" placeholder="Buscar atividade…" autocomplete="off">
+          </label>
+        </div>
+        <p class="visually-hidden" role="status" id="resultado"></p>
+        <div class="cards">
+          <a class="card" href="atividades/flexbox.html" data-tech="CSS" data-tags="flex-wrap grow align-self justify-content proporção">
+            <div class="cover css"><img src="assets/flexbox.svg" width="200" height="112" alt=""></div>
+            <div class="details">
+              <div class="meta"><span class="tag css">CSS</span> Intermediário</div>
+              <h2>Flexbox na prática <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></h2>
+              <p>Teste cinco layouts e ajuste a direção, a ordem e o alinhamento dos itens.</p>
+            </div>
+          </a>
+          <a class="card" href="atividades/json.html" data-tech="JavaScript" data-tags="array parse operador painel">
+            <div class="cover javascript"><img src="assets/json.svg" width="200" height="112" alt=""></div>
+            <div class="details">
+              <div class="meta"><span class="tag javascript">JavaScript</span> Intermediário</div>
+              <h2>Catálogo de ativos <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></h2>
+              <p>Converta JSON em uma lista de produtos e registre uma entrada com horário.</p>
+            </div>
+          </a>
+          <a class="card" href="atividades/formularios.html" data-tech="HTML" data-tags="input select checkbox radio arquivo data">
+            <div class="cover html"><img src="assets/formularios.svg" width="200" height="112" alt=""></div>
+            <div class="details">
+              <div class="meta"><span class="tag html">HTML</span> Básico</div>
+              <h2>Formulários <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></h2>
+              <p>Combine campos, valide escolhas e veja quais dados o formulário reúne.</p>
+            </div>
+          </a>
+          <a class="card" href="atividades/cores.html" data-tech="CSS" data-tags="rgba hexa gradiente background repetição">
+            <div class="cover css"><img src="assets/cores.svg" width="200" height="112" alt=""></div>
+            <div class="details">
+              <div class="meta"><span class="tag css">CSS</span> Básico</div>
+              <h2>Cores e fundos <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></h2>
+              <p>Compare RGB, HSL e hexadecimal. Experimente transparência e padrões de fundo.</p>
+            </div>
+          </a>
+          <a class="card" href="atividades/texto.html" data-tech="HTML" data-tags="semântica parágrafo ads citação formatação">
+            <div class="cover html"><img src="assets/texto.svg" width="200" height="112" alt=""></div>
+            <div class="details">
+              <div class="meta"><span class="tag html">HTML</span> Básico</div>
+              <h2>Estrutura e texto <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></h2>
+              <p>Explore a hierarquia de títulos, as listas e a ênfase em uma página institucional.</p>
+            </div>
+          </a>
+          <a class="card" href="atividades/dom.html" data-tech="JavaScript" data-tags="adição clique evento botão namoro">
+            <div class="cover javascript"><img src="assets/dom.svg" width="200" height="112" alt=""></div>
+            <div class="details">
+              <div class="meta"><span class="tag javascript">JavaScript</span> Básico</div>
+              <h2>Eventos e DOM <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></h2>
+              <p>Some valores, altere o fundo e controle as etapas de um convite interativo.</p>
+            </div>
+          </a>
+          <a class="card" href="atividades/box-model.html" data-tech="CSS" data-tags="caixa div span box-sizing block inline">
+            <div class="cover css"><img src="assets/box-model.svg" width="200" height="112" alt=""></div>
+            <div class="details">
+              <div class="meta"><span class="tag css">CSS</span> Intermediário</div>
+              <h2>Box model e bordas <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></h2>
+              <p>Meça o efeito de margem, borda e padding e compare três tipos de display.</p>
+            </div>
+          </a>
+          <a class="card" href="atividades/tabelas.html" data-tech="HTML" data-tags="th td rowspan colspan scope">
+            <div class="cover html"><img src="assets/tabelas.svg" width="200" height="112" alt=""></div>
+            <div class="details">
+              <div class="meta"><span class="tag html">HTML</span> Básico</div>
+              <h2>Tabelas <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></h2>
+              <p>Alterne a direção dos cabeçalhos e examine células que ocupam duas linhas ou colunas.</p>
+            </div>
+          </a>
+          <a class="card" href="atividades/logica.html" data-tech="JavaScript" data-tags="if else switch ternário auditoria marco">
+            <div class="cover javascript"><img src="assets/logica.svg" width="200" height="112" alt=""></div>
+            <div class="details">
+              <div class="meta"><span class="tag javascript">JavaScript</span> Intermediário</div>
+              <h2>Lógica e decisões <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></h2>
+              <p>Resolva seis desafios com arrays, variáveis, cálculos e condições.</p>
+            </div>
+          </a>
+          <a class="card" href="atividades/midia.html" data-tech="HTML" data-tags="picture iframe seo mídia metadados srcset">
+            <div class="cover html"><img src="assets/midia.svg" width="200" height="112" alt=""></div>
+            <div class="details">
+              <div class="meta"><span class="tag html">HTML</span> Básico</div>
+              <h2>Imagens e links <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></h2>
+              <p>Redimensione uma ilustração, teste links e veja uma página dentro de outra.</p>
+            </div>
+          </a>
+          <a class="card" href="atividades/seletores.html" data-tech="CSS" data-tags="hover pseudo-classe inline interno externo">
+            <div class="cover css"><img src="assets/seletores.svg" width="200" height="112" alt=""></div>
+            <div class="details">
+              <div class="meta"><span class="tag css">CSS</span> Básico</div>
+              <h2>Seletores e cascata <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></h2>
+              <p>Localize elementos por classe, atributo ou ID e compare a prioridade das regras.</p>
+            </div>
+          </a>
+          <a class="card" href="atividades/lacos.html" data-tech="JavaScript" data-tags="for in of rest callback arrow soma fahrenheit">
+            <div class="cover javascript"><img src="assets/lacos.svg" width="200" height="112" alt=""></div>
+            <div class="details">
+              <div class="meta"><span class="tag javascript">JavaScript</span> Intermediário</div>
+              <h2>Laços e funções <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></h2>
+              <p>Percorra arrays e objetos, converta temperaturas e teste funções de retorno.</p>
+            </div>
+          </a>
+        </div>
+        <div id="vazio" hidden>
+          <h2>Nenhuma atividade encontrada</h2>
+          <p>Experimente outro termo ou mude de tecnologia.</p>
+          <button type="button" id="limpar">Limpar filtros</button>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap row">
+      <span>ADS · Faculdade SENAI</span>
+      <a href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </footer>
+  </body>
+</html>

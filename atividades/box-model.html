@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Box model e bordas · Web Development Labs</title>
+    <meta name="description" content="Meça o efeito de margem, borda e padding e compare três tipos de display.">
+    <link rel="icon" type="image/svg+xml" href="../assets/labs.svg">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/atividades.css">
+    <script src="../js/tema.js" defer></script>
+    <script src="../js/box-model.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="top">
+      <div class="wrap row">
+        <a class="brand" href="../index.html">
+          <img src="../assets/labs.svg" alt="" width="37" height="37">
+          <span>Web Development <b>Labs</b></span>
+        </a>
+        <div class="tools">
+          <a class="author" href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <button type="button" id="tema" aria-label="Tema escuro" aria-pressed="false"><svg class="icon moon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 13A9 9 0 0 1 11 3 9 9 0 1 0 21 13Z"/></svg><svg class="icon sun" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M19 5l-1.5 1.5m-11 11L5 19m12.5-1.5L19 19"/></svg></button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap lab box-model" id="conteudo">
+      <a class="back" href="../index.html"><svg class="icon back" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 12H3l7-7m0 14-7-7"/></svg> Voltar ao catálogo</a>
+      <header class="intro">
+        <div class="meta"><span class="tag css">CSS</span> Intermediário</div>
+        <h1>Box model e bordas</h1>
+        <p>Meça o efeito de margem, borda e padding e compare três tipos de display.</p>
+      </header>
+      <div class="split">
+        <section class="panel stack">
+          <h2>Onde termina a caixa?</h2>
+          <div class="box-stage">
+            <div id="caixa"><span>Área</span></div>
+          </div>
+          <pre id="medidas"></pre>
+          <p>Em <code>content-box</code>, a largura declarada vale para o conteúdo. Em <code>border-box</code>, ela já inclui a borda e o preenchimento.</p>
+        </section>
+        <section class="panel stack">
+          <h2>Dimensões</h2>
+          <label>box-sizing
+            <select id="modelo">
+              <option>content-box</option>
+              <option>border-box</option>
+            </select>
+          </label>
+          <label>padding · <span id="padding-valor">14</span> px<input type="range" id="padding" max="20" value="14"></label>
+          <label>border · <span id="border-valor">5</span> px<input type="range" id="border" max="10" value="5"></label>
+          <label>margin · <span id="margin-valor">10</span> px<input type="range" id="margin" max="16" value="10"></label>
+          <label>border-style
+            <select id="estilo">
+              <option>solid</option>
+              <option>dotted</option>
+              <option>dashed</option>
+              <option>double</option>
+              <option>groove</option>
+              <option>ridge</option>
+              <option>inset</option>
+              <option>outset</option>
+              <option>none</option>
+              <option>hidden</option>
+              <option>dotted dashed solid double</option>
+            </select>
+          </label>
+        </section>
+      </div>
+      <section class="panel stack">
+        <h2>Bloco ou linha?</h2>
+        <label>display
+          <select id="display">
+            <option>inline</option>
+            <option>inline-block</option>
+            <option>block</option>
+          </select>
+        </label>
+        <div id="fluxo"><span>Um</span> <span>Dois</span> <span>Três</span></div>
+        <p>Os três elementos são <code>span</code> com largura de 120 px. No fluxo <code>inline</code>, a largura declarada não se aplica a esses textos.</p>
+      </section>
+      <nav class="related row" aria-label="Atividades">
+        <a href="../index.html"><svg class="icon back" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 12H3l7-7m0 14-7-7"/></svg> Catálogo</a>
+        <a href="seletores.html">Seletores e cascata <svg class="icon right" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M3 12h18l-7-7m0 14 7-7"/></svg></a>
+      </nav>
+    </main>
+    <footer class="wrap row">
+      <span>ADS · Faculdade SENAI</span>
+      <a href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </footer>
+  </body>
+</html>
