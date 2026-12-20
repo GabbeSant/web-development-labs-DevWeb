@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Painel de ativos em JSON · Legado · Web Development Labs</title>
+    <meta name="description" content="Registro de operador com horário e quatro produtos gerados por JavaScript.">
+    <link rel="icon" type="image/svg+xml" href="../assets/labs.svg">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/atividades.css">
+    <link rel="stylesheet" href="../css/legado.css">
+    <script src="../js/tema.js" defer></script>
+    <script src="../js/legado.js" defer></script>
+  </head>
+  <body class="archive">
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="top">
+      <div class="wrap row">
+        <a class="brand" href="index.html">
+          <img src="../assets/labs.svg" alt="" width="37" height="37">
+          <span>Web Development <b>Labs</b></span>
+        </a>
+        <nav class="versions" aria-label="Versão do laboratório">
+          <a href="../atividades/json.html?origem=json">Versão atual</a>
+          <a href="index.html" aria-current="page">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6M3.3 10a9 9 0 1 1 2.1 8M12 7v5l3 2"/></svg>
+            Modo legado
+          </a>
+        </nav>
+        <div class="tools">
+          <a class="author" href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <button type="button" id="tema" aria-label="Tema escuro" aria-pressed="false"><svg class="icon moon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 13A9 9 0 0 1 11 3 9 9 0 1 0 21 13Z"/></svg><svg class="icon sun" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M19 5l-1.5 1.5m-11 11L5 19m12.5-1.5L19 19"/></svg></button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap exercise" id="conteudo" data-exercise="json">
+      <div class="row trail">
+        <a class="back" href="index.html">← Acervo de aulas</a>
+        <a class="compare" href="../atividades/json.html?origem=json">Ver versão atual <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </div>
+      <header class="intro">
+        <div class="meta"><span class="tag javascript">JavaScript</span> Código de aula · 100% humano</div>
+        <h1>Painel de ativos em JSON</h1>
+        <p>Registro de operador com horário e quatro produtos gerados por JavaScript.</p>
+      </header>
+      <section class="viewer" aria-label="Visualizador do exercício">
+        <div class="row bar">
+          <div class="views" role="group" aria-label="Exibir resultado ou código">
+            <button type="button" aria-controls="resultado" aria-pressed="true">Prévia</button>
+            <button type="button" aria-controls="html" aria-pressed="false">HTML</button>
+            <button type="button" aria-controls="css" aria-pressed="false">CSS</button>
+            <button type="button" aria-controls="js" aria-pressed="false">JS</button>
+          </div>
+          <button class="restart" id="reiniciar" type="button">↻ Reiniciar</button>
+        </div>
+        <p class="observation">Use um apelido fictício. Os detalhes dos produtos aparecem no painel de mensagens do visualizador.</p>
+        <div class="panes">
+          <div id="resultado">
+            <label class="fit"><input type="checkbox" id="ajustar" checked> Ajustar prévia à tela</label>
+            <output id="aviso" role="status" hidden></output>
+            <div id="tela"></div>
+          </div>
+          <pre id="html" hidden tabindex="0" aria-label="Código de aula · HTML"><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="pt-br"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8" /&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;
+    &lt;title&gt;JavaScript Atividade&lt;/title&gt;
+    &lt;link rel="stylesheet" href="css/style.css" /&gt;
+    &lt;link rel="shortcut icon" href="img/javascript.png" type="image/x-icon"&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Painel de Controle Institucional&lt;/h1&gt;
+    &lt;/header&gt;
+    &lt;main&gt;
+      &lt;div class="exer01"&gt;
+        &lt;h2&gt;Exercício 1: Captura de Evento&lt;/h2&gt;
+        &lt;hr /&gt;
+        &lt;label for="busca"&gt;Nome do Operador&lt;/label&gt;
+        &lt;input name="busca" id="busca"/&gt;
+        &lt;button type="submit" id="registro"&gt;Registrar Entrada&lt;/button&gt;
+        &lt;p id="mensagem"&gt;&lt;/p&gt;
+      &lt;/div&gt;
+      &lt;div class="exer02"&gt;
+        &lt;h2&gt;Exercício 2: Catálogo de Ativos (Via JSON)&lt;/h2&gt;
+        &lt;hr/&gt;
+        &lt;p&gt;
+          Os itens abaixo foram gerados dinamicamente interpretando uma
+          estrutura JSON e organizados com Flexbox.
+        &lt;/p&gt;
+        &lt;div class="container"&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/main&gt;
+    &lt;script src="js/script.js"&gt;&lt;/script&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+          <pre id="css" hidden tabindex="0" aria-label="Código de aula · CSS"><code>*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+header{
+    background-color: #1E293B;
+    color: white;
+    padding: 15px;
+    font-size: 12px;
+}
+body{
+    background-color: #F9FAFC;
+    
+}
+main{
+    display: flex;
+    margin: 1%;
+}
+.exer01,.exer02 {
+    margin: 1%;
+    padding: 50px;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 5px;
+    gap: 10px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+p,label {
+    font-size: 15px;
+    color: #4F4E52;
+}
+.exer01{
+    width: 30%;
+}
+.exer02{
+    width: 70%;
+}
+h2{
+    font-size: 20px;
+}
+#registro{
+    color: white;
+    background-color: #2266E5;
+    border: none;
+    padding: 10px;
+    width: 150px;
+    border-radius: 5px;
+}
+#registro:hover {
+    background-color: #0b388b;
+    cursor: pointer;
+}
+#mensagem {
+    color: green;
+    font-weight: bold;
+    font-size: 12px;
+}
+#busca {
+    padding: 5px;
+}
+p span {
+    color: #2065F0;
+    font-weight: bold;
+}
+.container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 10px;
+}
+.conteudo {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border: solid 2px #EBEDEF;
+    border-radius: 5px;
+    width: calc(50% - 10px);
+    padding: 25px;
+  }
+  
+.conteudo button {
+    background-color: #F9FAFC;
+    border: solid 2px #2065F0; 
+    color: #2065F0;
+    padding: 10px;
+    border-radius: 5px;
+    width: 100%;
+}
+.conteudo button:hover {
+    background-color: #2065F0;
+    color: white;
+    cursor: pointer;
+}</code></pre>
+          <pre id="js" hidden tabindex="0" aria-label="Código de aula · JS"><code>// EXERCÍCIO 1: Captura de Operador e Registro de Horário
+
+const botaoRegistrar = document.getElementById("registro");
+const campoBusca = document.getElementById("busca");
+const mensagem = document.getElementById("mensagem"); 
+
+
+botaoRegistrar.addEventListener("click", function () {
+  
+  const nomeDigitado = campoBusca.value;
+
+  // .trim() remove espaços em branco das bordas (ex: "   " vira "")
+  // === '' significa "é exatamente igual a uma string vazia
+  if (nomeDigitado.trim() === "") {
+    // Campo vazio → mostrar mensagem de erro em vermelho
+    mensagem.textContent = "Erro: Nome do operador inválido.";
+    mensagem.style.color = "red";
+  } else {
+
+    // new Date() cria um objeto com a data e hora exata do momento
+    const agora = new Date();
+
+    const hora = agora.getHours(); // retorna a hora 0 a 23
+
+    const minutos = agora.getMinutes();
+
+    mensagem.textContent = `Acesso autorizado para ${nomeDigitado} às ${hora}:${minutos}.`;
+    mensagem.style.color = "green";
+  }
+});
+
+// EXERCÍCIO 2: Catálogo de Ativos Dinâmico (Renderização via JSON)
+
+// Definir os dados no formato JSON
+const textoJSON = `[ 
+    { "id": 101, "nome": "Licença Software Enterprise", "preco": 1250.00 }, 
+    { "id": 102, "nome": "Monitor Corporativo 27", "preco": 890.90 }, 
+    { "id": 103, "nome": "Teclado Mecânico Silencioso", "preco": 340.00 }, 
+    { "id": 104, "nome": "Servidor Dedicado Cloud", "preco": 4500.00 } 
+  ]`;
+  
+  // JSON.parse() transforma o texto JSON em uma string/array que o JS consegue usar, é oque deveria ter feito na P2  
+  const produtos = JSON.parse(textoJSON);
+
+// Seleciona o container onde os cards serão inseridos
+// querySelector encontra o primeiro elemento que corresponde ao seletor CSS
+const container = document.querySelector(".container");
+
+container.innerHTML = "";
+
+// Percorrer cada produto do array e criar um card para ele
+// forEach() executa uma função uma vez para cada item do array
+// 'produto' é o nome que escolhemos para representar cada item na iteração
+produtos.forEach(function (produto) {
+
+  const preco = produto.preco.toFixed(2)
+
+  const card = document.createElement("div");
+
+  card.classList.add("conteudo");
+
+  card.innerHTML = `
+        &lt;h3&gt;${produto.nome}&lt;/h3&gt;
+        &lt;p&gt;&lt;span&gt;R$ ${preco}&lt;/span&gt;&lt;/p&gt;
+        &lt;button type="button"&gt;Ver Detalhes&lt;/button&gt;
+    `;
+
+  const botaoDetalhes = card.querySelector("button");
+
+  // evento de clique no botão "Ver Detalhes"
+  // Ao clicar, exibe um alerta com o ID e o Nome do produto
+  botaoDetalhes.addEventListener("click", function () {
+    // alert() abre uma janela pop-up com a mensagem indicada
+    // \n cria uma quebra de linha dentro da string
+    alert(`ID: ${produto.id}\nNome: ${produto.nome}`);
+  });
+  container.appendChild(card);
+});
+</code></pre>
+        </div>
+      </section>
+      <p class="provenance">O código da aula foi escrito sem IA. A navegação e o visualizador foram criados depois, com apoio de IA. <a href="../atividades/json.html?origem=json">Comparar com Catálogo de ativos</a>.</p>
+      <nav class="pager row" aria-label="Navegar pelo acervo">
+        <a href="convite.html">← Anterior</a>
+        <span>22 / 22</span>
+        <a href="primeira-pagina.html">Próximo →</a>
+      </nav>
+    </main>
+    <footer class="wrap row">
+      <span>ADS · Faculdade SENAI</span>
+      <a href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </footer>
+  </body>
+</html>

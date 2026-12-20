@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quer namorar comigo? · Legado · Web Development Labs</title>
+    <meta name="description" content="Um convite com imagens, respostas em etapas e botão que muda de lugar.">
+    <link rel="icon" type="image/svg+xml" href="../assets/labs.svg">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/atividades.css">
+    <link rel="stylesheet" href="../css/legado.css">
+    <script src="../js/tema.js" defer></script>
+    <script src="../js/legado.js" defer></script>
+  </head>
+  <body class="archive">
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="top">
+      <div class="wrap row">
+        <a class="brand" href="index.html">
+          <img src="../assets/labs.svg" alt="" width="37" height="37">
+          <span>Web Development <b>Labs</b></span>
+        </a>
+        <nav class="versions" aria-label="Versão do laboratório">
+          <a href="../atividades/dom.html?origem=convite">Versão atual</a>
+          <a href="index.html" aria-current="page">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6M3.3 10a9 9 0 1 1 2.1 8M12 7v5l3 2"/></svg>
+            Modo legado
+          </a>
+        </nav>
+        <div class="tools">
+          <a class="author" href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <button type="button" id="tema" aria-label="Tema escuro" aria-pressed="false"><svg class="icon moon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 13A9 9 0 0 1 11 3 9 9 0 1 0 21 13Z"/></svg><svg class="icon sun" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M19 5l-1.5 1.5m-11 11L5 19m12.5-1.5L19 19"/></svg></button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap exercise" id="conteudo" data-exercise="convite">
+      <div class="row trail">
+        <a class="back" href="index.html">← Acervo de aulas</a>
+        <a class="compare" href="../atividades/dom.html?origem=convite">Ver versão atual <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </div>
+      <header class="intro">
+        <div class="meta"><span class="tag javascript">JavaScript</span> Código de aula · 100% humano</div>
+        <h1>Quer namorar comigo?</h1>
+        <p>Um convite com imagens, respostas em etapas e botão que muda de lugar.</p>
+        <nav class="siblings" aria-label="Outros exercícios deste tema">
+          <strong>Mesmo tema</strong>
+          <a href="introducao-js.html">Introdução ao JavaScript</a>
+        </nav>
+      </header>
+      <section class="viewer" aria-label="Visualizador do exercício">
+        <div class="row bar">
+          <div class="views" role="group" aria-label="Exibir resultado ou código">
+            <button type="button" aria-controls="resultado" aria-pressed="true">Prévia</button>
+            <button type="button" aria-controls="html" aria-pressed="false">HTML</button>
+            <button type="button" aria-controls="css" aria-pressed="false">CSS</button>
+            <button type="button" aria-controls="js" aria-pressed="false">JS</button>
+          </div>
+          <button class="restart" id="reiniciar" type="button">↻ Reiniciar</button>
+        </div>
+        <p class="observation">Na versão de aula, o botão “Não” se move e pode desaparecer. Use Reiniciar para voltar ao início.</p>
+        <div class="panes">
+          <div id="resultado">
+            <label class="fit"><input type="checkbox" id="ajustar" checked> Ajustar prévia à tela</label>
+            <output id="aviso" role="status" hidden></output>
+            <div id="tela"></div>
+          </div>
+          <pre id="html" hidden tabindex="0" aria-label="Código de aula · HTML"><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8" /&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;
+    &lt;title&gt;Quer namorar comigo?&lt;/title&gt;
+    &lt;link rel="stylesheet" href="css/style.css" /&gt;
+    &lt;link rel="shortcut icon" href="images/icons8-diamond-heart-96.png" type="image/x-icon"&gt;
+  &lt;/head&gt;
+  &lt;body id="body"&gt;
+    &lt;main&gt;
+      &lt;img src="images/Sonic Romantico.jpg" alt="imagens romanticas" id="minhaImagem"&gt;
+      &lt;h1 id="titulo"&gt;Quer namorar comigo?&lt;/h1&gt;
+      &lt;div id="botoes"&gt;
+      &lt;button id="SIM"&gt;SIM&lt;/button&gt;
+      &lt;button id="NÃO"&gt;NÃO&lt;/button&gt;
+    &lt;/div&gt;
+      &lt;script src="js/script.js"&gt;&lt;/script&gt;
+    &lt;/main&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+          <pre id="css" hidden tabindex="0" aria-label="Código de aula · CSS"><code>* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ff8da1;
+    font-family: 'Poppins', sans-serif;
+    position: relative;
+    height: 100vh; /* Para ocupar toda a tela */
+    overflow: hidden;
+}
+
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* Centraliza horizontalmente */
+    align-items: center;
+    /* Centraliza verticalmente */
+    min-height: 100vh;
+    /* Define altura total da tela */
+    margin: 0;
+    color: white;
+}
+main img {
+    margin: 25px;
+    width: 300px;
+    min-height: 100px;
+    border-radius: 10px;
+}
+main h1 {
+    margin: 10px;
+    text-align: center;
+}
+#SIM {
+    font-weight: bolder;
+    width: 100px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: violet;
+    color: white;
+    margin-right: 20px;
+    border: 2px solid whitesmoke;
+    font-family: 'Poppins', sans-serif;
+    font-size: large;
+}
+
+#NÃO {
+    font-weight: bolder;
+    width: 100px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: crimson;
+    color: white;
+    border: 2px solid whitesmoke;
+    font-family: 'Poppins', sans-serif;
+    font-size: large;
+    
+}
+#botoes {
+    height: auto;
+    width: auto;
+    margin: 10px;
+}
+</code></pre>
+          <pre id="js" hidden tabindex="0" aria-label="Código de aula · JS"><code>const emlH1 = document.getElementById("titulo");
+const yes = document.getElementById("SIM");
+const nope = document.getElementById("NÃO");
+const imgTroca = document.getElementById("minhaImagem");
+const fundo = document.getElementById("body");
+let etapaAtual = 0;
+const etapas = [
+  {
+    texto: "Tem certeza?",
+    imagem: "images/aviso.jpg",
+  },
+  {
+    texto: "Olha que eu vou ficar triste, igual o mano aqui",
+    imagem: "images/dom-triste.jpg",
+  },
+  {
+    texto: "Última chance hein...",
+    imagem: "images/crocodilo.jpg",
+  },
+  {
+    texto: "VOCÊ QUER NAMORAR COMIGO?",
+    imagem: "images/gato.jpg",
+  },
+];
+
+yes.addEventListener("click", function () {
+  emlH1.textContent = "Que isso, desse jeito fico timido";
+  yes.style.display = "none";
+  nope.style.display = "none";
+  imgTroca.src = "images/timido.jpg";
+  fundo.style.backgroundColor = "#e6454e";
+});
+
+nope.addEventListener("click", function () {
+  // nope.style.opacity = "5%";
+  nope.style.position = "absolute";
+
+  emlH1.innerHTML = etapas[etapaAtual].texto;
+  imgTroca.src = etapas[etapaAtual].imagem;
+
+  // Avança etapa (sem estourar o limite)
+  if (etapaAtual &lt; etapas.length) {
+    etapaAtual++;
+  }
+
+  if (etapaAtual == 2) {
+    yes.style.background = "linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet)";
+  } else if (etapaAtual == 3) {
+    nope.style.opacity = "5%";
+  } else if (etapaAtual == 4) {
+    nope.style.display = "none";
+  }
+
+  const btnWidth = nope.offsetWidth;
+  const btnHeight = nope.offsetHeight;
+
+  const x = Math.max(
+    0,
+    Math.min(window.innerWidth - btnWidth, Math.random() * window.innerWidth),
+  );
+  const y = Math.max(
+    0,
+    Math.min(
+      window.innerHeight - btnHeight,
+      Math.random() * window.innerHeight,
+    ),
+  );
+
+  nope.style.left = x + "px";
+  nope.style.top = y + "px";
+});
+// nope.addEventListener("click", function () {
+//     emlH1.innerHTML = "...";
+//     imgTroca.src = "images/crocodilo.jpg";
+//   });
+</code></pre>
+        </div>
+      </section>
+      <p class="provenance">O código da aula foi escrito sem IA. A navegação e o visualizador foram criados depois, com apoio de IA. <a href="../atividades/dom.html?origem=convite">Comparar com Eventos e DOM</a>.</p>
+      <nav class="pager row" aria-label="Navegar pelo acervo">
+        <a href="logica.html">← Anterior</a>
+        <span>21 / 22</span>
+        <a href="json.html">Próximo →</a>
+      </nav>
+    </main>
+    <footer class="wrap row">
+      <span>ADS · Faculdade SENAI</span>
+      <a href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </footer>
+  </body>
+</html>

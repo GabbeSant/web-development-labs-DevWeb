@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Planos de fundo · Legado · Web Development Labs</title>
+    <meta name="description" content="Textura de papel, repetição e gradientes.">
+    <link rel="icon" type="image/svg+xml" href="../assets/labs.svg">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/atividades.css">
+    <link rel="stylesheet" href="../css/legado.css">
+    <script src="../js/tema.js" defer></script>
+    <script src="../js/legado.js" defer></script>
+  </head>
+  <body class="archive">
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="top">
+      <div class="wrap row">
+        <a class="brand" href="index.html">
+          <img src="../assets/labs.svg" alt="" width="37" height="37">
+          <span>Web Development <b>Labs</b></span>
+        </a>
+        <nav class="versions" aria-label="Versão do laboratório">
+          <a href="../atividades/cores.html?origem=fundos">Versão atual</a>
+          <a href="index.html" aria-current="page">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6M3.3 10a9 9 0 1 1 2.1 8M12 7v5l3 2"/></svg>
+            Modo legado
+          </a>
+        </nav>
+        <div class="tools">
+          <a class="author" href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <button type="button" id="tema" aria-label="Tema escuro" aria-pressed="false"><svg class="icon moon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 13A9 9 0 0 1 11 3 9 9 0 1 0 21 13Z"/></svg><svg class="icon sun" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M19 5l-1.5 1.5m-11 11L5 19m12.5-1.5L19 19"/></svg></button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap exercise" id="conteudo" data-exercise="fundos">
+      <div class="row trail">
+        <a class="back" href="index.html">← Acervo de aulas</a>
+        <a class="compare" href="../atividades/cores.html?origem=fundos">Ver versão atual <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </div>
+      <header class="intro">
+        <div class="meta"><span class="tag css">CSS</span> Código de aula · 100% humano</div>
+        <h1>Planos de fundo</h1>
+        <p>Textura de papel, repetição e gradientes.</p>
+        <nav class="siblings" aria-label="Outros exercícios deste tema">
+          <strong>Mesmo tema</strong>
+          <a href="cores.html">Formatos de cor</a>
+        </nav>
+      </header>
+      <section class="viewer" aria-label="Visualizador do exercício">
+        <div class="row bar">
+          <div class="views" role="group" aria-label="Exibir resultado ou código">
+            <button type="button" aria-controls="resultado" aria-pressed="true">Prévia</button>
+            <button type="button" aria-controls="html" aria-pressed="false">HTML</button>
+            <button type="button" aria-controls="css" aria-pressed="false">CSS</button>
+          </div>
+          <button class="restart" id="reiniciar" type="button">↻ Reiniciar</button>
+        </div>
+        <p class="observation">A diferença entre gradient-Fake e gradient-fake foi preservada.</p>
+        <div class="panes">
+          <div id="resultado">
+            <output id="aviso" role="status" hidden></output>
+            <div id="tela"></div>
+          </div>
+          <pre id="html" hidden tabindex="0" aria-label="Código de aula · HTML"><code>&lt;!doctype html&gt;
+&lt;html lang="pt-br"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8" /&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;
+    &lt;title&gt;Background&lt;/title&gt;
+    &lt;link rel="stylesheet" href="css/style.css" /&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Conhecer as formas de trabalhar com Background no CSS&lt;/h1&gt;
+    &lt;div class="repeat"&gt;
+      &lt;h2&gt;Olha este Background massa&lt;/h2&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class="gradient"&gt;
+        &lt;H2&gt;OLHA ESTE gradient&lt;/H2&gt;
+    &lt;/div&gt;
+    &lt;div class="gradient-Fake"&gt;
+        &lt;h2&gt;Isso é feike&lt;/h2&gt;
+        &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+      &lt;p&gt;
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut,
+        dignissimos! Rem rerum debitis libero quas quisquam maxime eaque,
+        corrupti unde, quae excepturi quo aliquid! Ab corrupti illo repellat
+        fuga hic.
+      &lt;/p&gt;
+    &lt;/div&gt;
+    &lt;script src="js/script.js"&gt;&lt;/script&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+          <pre id="css" hidden tabindex="0" aria-label="Código de aula · CSS"><code>/* Reset CSS */
+* {
+  margin: 10;
+  padding: 0;
+  border: 0;
+}
+/* Configuração de cores para toda a página (body) */
+
+body {
+  /* margin: 10em; */
+  margin: 5% 10%;
+  /*      TB RL */
+  background-color: rgb(126, 126, 206);
+  opacity: 1;
+  background-image: url("../images/paper.gif");
+  background-repeat: repeat-y;
+  background-position: right;
+  background-attachment: scroll;
+  /* background-repeat: repeat-x; */
+  /* background-repeat: repeat; */
+  /* background-color: lightblue;
+  opacity: 0.7;
+  background-image: url("/images/paper.gif");
+  background-repeat:no-repeat;
+  background-position: right top; */
+  /* background: colorr image repeat position */
+  /* background: lightblue url("/images/paper. gif") no-repeat right top;
+   background-attachment:scroll;
+    margin:5% 10%; */
+}
+h1 {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  text-align: center;
+  color: rgb(233, 233, 233);
+}
+.repeat {
+  padding: 20px;
+  background-image: url("../images/paper.gif");
+  /* background-repeat: repeat-x; */
+  text-align: center;
+  /* background-repeat: repeat; */
+  background-attachment: scroll;
+  border-radius: 10px;
+}
+.repeat h2 {
+  padding: 20px;
+}
+/* shit + ALT +seta para baixo  */
+.gradient {
+  border-radius: 1em;
+  background: #13bf3e;
+  background: linear-gradient(
+    90deg,
+    rgba(19, 191, 62, 1) 0%,
+    rgba(201, 144, 222, 1) 49%,
+    rgba(156, 59, 191, 1) 100%
+  );
+}
+.gradient h2 {
+  color: rgb(230, 230, 230);
+  padding: 1em;
+}
+.gradient-fake {
+    background-image: url("../images/gradient_bg.png");
+    background-position: top;
+    
+}</code></pre>
+        </div>
+      </section>
+      <p class="provenance">O código da aula foi escrito sem IA. A navegação e o visualizador foram criados depois, com apoio de IA. <a href="../atividades/cores.html?origem=fundos">Comparar com Cores e fundos</a>.</p>
+      <nav class="pager row" aria-label="Navegar pelo acervo">
+        <a href="cores.html">← Anterior</a>
+        <span>11 / 22</span>
+        <a href="bordas.html">Próximo →</a>
+      </nav>
+    </main>
+    <footer class="wrap row">
+      <span>ADS · Faculdade SENAI</span>
+      <a href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </footer>
+  </body>
+</html>

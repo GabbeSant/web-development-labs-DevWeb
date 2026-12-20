@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Seletores CSS · Legado · Web Development Labs</title>
+    <meta name="description" content="Seleção por classe, ID, atributo, parentesco e estado do mouse.">
+    <link rel="icon" type="image/svg+xml" href="../assets/labs.svg">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/atividades.css">
+    <link rel="stylesheet" href="../css/legado.css">
+    <script src="../js/tema.js" defer></script>
+    <script src="../js/legado.js" defer></script>
+  </head>
+  <body class="archive">
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="top">
+      <div class="wrap row">
+        <a class="brand" href="index.html">
+          <img src="../assets/labs.svg" alt="" width="37" height="37">
+          <span>Web Development <b>Labs</b></span>
+        </a>
+        <nav class="versions" aria-label="Versão do laboratório">
+          <a href="../atividades/seletores.html?origem=seletores">Versão atual</a>
+          <a href="index.html" aria-current="page">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6M3.3 10a9 9 0 1 1 2.1 8M12 7v5l3 2"/></svg>
+            Modo legado
+          </a>
+        </nav>
+        <div class="tools">
+          <a class="author" href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <button type="button" id="tema" aria-label="Tema escuro" aria-pressed="false"><svg class="icon moon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 13A9 9 0 0 1 11 3 9 9 0 1 0 21 13Z"/></svg><svg class="icon sun" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M19 5l-1.5 1.5m-11 11L5 19m12.5-1.5L19 19"/></svg></button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap exercise" id="conteudo" data-exercise="seletores">
+      <div class="row trail">
+        <a class="back" href="index.html">← Acervo de aulas</a>
+        <a class="compare" href="../atividades/seletores.html?origem=seletores">Ver versão atual <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </div>
+      <header class="intro">
+        <div class="meta"><span class="tag css">CSS</span> Código de aula · 100% humano</div>
+        <h1>Seletores CSS</h1>
+        <p>Seleção por classe, ID, atributo, parentesco e estado do mouse.</p>
+        <nav class="siblings" aria-label="Outros exercícios deste tema">
+          <strong>Mesmo tema</strong>
+          <a href="primeiro-css.html">Primeiros estilos</a>
+        </nav>
+      </header>
+      <section class="viewer" aria-label="Visualizador do exercício">
+        <div class="row bar">
+          <div class="views" role="group" aria-label="Exibir resultado ou código">
+            <button type="button" aria-controls="resultado" aria-pressed="true">Prévia</button>
+            <button type="button" aria-controls="html" aria-pressed="false">HTML</button>
+            <button type="button" aria-controls="css" aria-pressed="false">CSS</button>
+          </div>
+          <button class="restart" id="reiniciar" type="button">↻ Reiniciar</button>
+        </div>
+        <div class="panes">
+          <div id="resultado">
+            <output id="aviso" role="status" hidden></output>
+            <div id="tela"></div>
+          </div>
+          <pre id="html" hidden tabindex="0" aria-label="Código de aula · HTML"><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="pt-BR"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8" /&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;
+    &lt;title&gt;Projeto Seletores CSS&lt;/title&gt;
+    &lt;link rel="stylesheet" href="css/style.css" /&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Conhecer os seletores de CSS&lt;/h1&gt;
+    &lt;h2&gt;Utilizando seletor simples&lt;/h2&gt;
+    &lt;p&gt;Paragrafo que será formatado utilizado o seletor simples (tag html)&lt;/p&gt;
+
+    &lt;h2&gt;Utilizando seletor pelo ID&lt;/h2&gt;
+    &lt;p id="IDparagrafoExclusivo"&gt;
+      Formatando este paragrafo através do seu identificador único - ID e
+      alterar para azul
+    &lt;/p&gt;
+
+    &lt;h2&gt;Utilizando seletor pela classe do elemento&lt;/h2&gt;
+    &lt;p class="pClasseNoticia"&gt;
+      Configurar este texto selencionando-o pelo seu nome de classe
+    &lt;/p&gt;
+    &lt;p id="superior" class="pClasseNoticia"&gt;
+      Configurar este texto selencionando-o pelo seu nome de classe
+    &lt;/p&gt;
+
+    &lt;p class="centro"&gt;Centro&lt;/p&gt;
+    &lt;p class="largo"&gt;Largo&lt;/p&gt;
+
+    &lt;h2&gt;Utilizando seletores de atrivuto, que combina o simples + atributo&lt;/h2&gt;
+    &lt;a href="https://www.google.com/?hl=pt_BR" target=""&gt;Google&lt;/a&gt;
+    &lt;a href="https://www.sp.senai.br/" target="_blank"&gt;SENAI&lt;/a&gt;
+
+    &lt;h2&gt;Utilizando seletores combinados com outros seletores simples&lt;/h2&gt;
+    &lt;div&gt;
+      &lt;p&gt;
+        Paragrafo que será formatado pelo seletor combinado simples "div &gt; p"
+      &lt;/p&gt;
+      &lt;section&gt;
+        &lt;p&gt;Este aqui não será formatado!&lt;/p&gt;
+      &lt;/section&gt;
+    &lt;/div&gt;
+
+    &lt;div class="box"&gt;
+      &lt;h3&gt;
+        Formatar a cor de fundo da div, e posterior formar o texto do paragrafo
+        filho da div
+      &lt;/h3&gt;
+    &lt;/div&gt;
+    &lt;h2&gt;Utilizando seletor de pseudo: classe dos elementos HTML&lt;/h2&gt;
+    &lt;nav&gt;
+      &lt;a href="https://www.sp.senai.br/" target=""&gt;SENAI&lt;/a&gt; &lt;br /&gt;
+      &lt;a href="https://www.google.com/?hl=pt_BR" target="_blank"&gt;Google&lt;/a&gt;
+    &lt;/nav&gt;
+    &lt;!-- Utilizar pseudo-classe para mostrar ou não elementos ocultos --&gt;
+     &lt;div class="elementoOculto"&gt;
+        Passe o mouse aqui para encontrar um texto oculto!
+        &lt;p&gt;Texto que vai aparecer ao passar o mouse sobre a div&lt;/p&gt;
+     &lt;/div&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+          <pre id="css" hidden tabindex="0" aria-label="Código de aula · CSS"><code>/* Reset CSS universal */
+* {
+  padding: 0;
+}
+
+/* Utilizando seletor simples - tag html */
+p {
+  text-align: center;
+  color: red;
+}
+
+/* Utilizando seletor por ID - Identificar único do elemento html */
+#IDparagrafoExclusivo {
+  text-align: right;
+  color: blue;
+}
+
+/* Utilizando seletor de Classe - Para formatar todos os elementos que contenham está classe */
+.pClasseNoticia {
+  text-align: left;
+  color: green;
+}
+#superior {
+  color: yellow;
+}
+/* Combinando seletores simples e classe para
+seleção do elemento HTML */
+p.centro {
+  text-align: center;
+  color: brown;
+}
+/* Selecio elemento p que contém a classe largo */
+p.largo {
+  font-size: 200%;
+}
+
+/* utilizando seletor no target */
+a[target] {
+  color: yellow;
+}
+a[target="_blank"] {
+  background-color: aquamarine;
+}
+
+/* Utilizando seletor combinado para formatar os filhos diretos da DIV que sejam paragrafos */
+div &gt; p {
+  color: gold;
+  border: 2px solid gray;
+}
+
+/* div p{
+    color: gold;
+    border: 2px solid gray;
+} */
+.box {
+  font-size: 25px;
+  border: 2px solid coral;
+}
+.box &gt; h3 {
+  color: white;
+  background-color: black;
+}
+
+/* Utilizando seletor de pseudo:classe para formatar os links "a" */
+nav a:active,
+nav a:visited,
+nav a:link {
+  background-color: white;
+  color: blue;
+}
+nav a:hover {
+  background-color: red;
+  color: white;
+}
+.elementoOculto p {
+  display: none;
+}
+.elementoOculto:hover p{
+    display: block;
+}</code></pre>
+        </div>
+      </section>
+      <p class="provenance">O código da aula foi escrito sem IA. A navegação e o visualizador foram criados depois, com apoio de IA. <a href="../atividades/seletores.html?origem=seletores">Comparar com Seletores e cascata</a>.</p>
+      <nav class="pager row" aria-label="Navegar pelo acervo">
+        <a href="primeiro-css.html">← Anterior</a>
+        <span>09 / 22</span>
+        <a href="cores.html">Próximo →</a>
+      </nav>
+    </main>
+    <footer class="wrap row">
+      <span>ADS · Faculdade SENAI</span>
+      <a href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </footer>
+  </body>
+</html>

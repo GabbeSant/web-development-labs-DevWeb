@@ -1,0 +1,26 @@
+/* Ajustes opcionais apenas na prévia, sem modificar os exemplos de código. */
+@media (max-width: 980px) {
+  [data-fit] body { overflow-wrap: anywhere; }
+  [data-fit="formatacao"] pre { white-space: pre-wrap; }
+  [data-fit="logica"] .desafio { margin: 2rem 1rem; padding: .5rem; }
+  [data-fit="display"] li { display: inline-block; margin: .25rem; }
+  [data-fit="formularios"] :is(input,select,textarea) { box-sizing: border-box; max-width: calc(100% - 1rem); }
+  [data-fit="imagens-links"] img { box-sizing: border-box; max-width: 100%; height: auto; }
+  [data-fit="imagens-links"] .GifdaInternet { flex-wrap: wrap; gap: 1rem; padding: .5rem; }
+  [data-fit="json"] main { flex-direction: column; }
+  [data-fit="json"] :is(.exer01,.exer02) { width: auto; min-height: auto; padding: 1.1rem; }
+  [data-fit="json"] .container { padding: 0; }
+  [data-fit="json"] .conteudo { width: 100%; padding: 1rem; }
+  [data-fit="desafio-flexbox"] :is(#flexcontainer01, #flexcontainer02, #flexcontainer03, #flexcontainer04, #flexcontainer05) > div {
+    font-size: clamp(1rem, 3vw, 1.6rem);
+    margin: 1.4vw;
+    padding: 2.5vw;
+    min-width: 0;
+  }
+  [data-fit="flexbox"] div[id] > div { margin: 1.4vw; padding: 2.5vw; }
+  [data-fit="box-model"] :is(.area1,.area2) { margin-inline: 0; max-width: calc(100% - 90px); }
+  [data-fit="box-model"] .area3 { max-width: calc(100% - 80px); }
+  [data-fit="box-model"] .area4 { max-width: 100%; }
+}
+[data-fit="convite"] main img { object-fit: contain; max-height: 48vh; max-width: 85%; margin: .7rem; }
+[data-fit="convite"] h1 { font-size: clamp(1.35rem, 5vw, 2rem); }

@@ -1,0 +1,137 @@
+/* O tema do acervo vale só para a navegação ao redor dos exercícios. */
+.archive {
+  --accent: #126854;
+  --soft: #e3f5ef;
+}
+[data-theme="dark"] .archive {
+  --accent: #8ee5c3;
+  --soft: #213e3e;
+}
+.archive .hero { padding-block: 1.7rem; }
+.archive .hero p:last-child { max-width: 52ch; }
+.archive .hero strong { color: var(--ink); }
+.archive :is(h1, h2) { text-wrap: balance; }
+.records {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.record {
+  display: grid;
+  grid-template-columns: auto 1fr auto auto;
+  align-items: center;
+  gap: 1rem;
+  border-radius: 10px;
+  padding: 1.2rem;
+}
+.record .serial {
+  font: bold .94rem var(--mono);
+  color: var(--accent);
+  background: var(--soft);
+  min-width: 2.65rem;
+  text-align: center;
+  padding-block: .78rem;
+  border-radius: 6px;
+}
+.entry h2 { font-size: 1.17rem; letter-spacing: -.025em; }
+.entry p { font-size: .925rem; line-height: 1.5; margin-top: .35rem; }
+.record svg { color: var(--muted); }
+.provenance { font-size: .93rem; margin: 1.6rem 0; max-width: 78ch; }
+
+.trail { margin: 1.3rem 0; }
+.trail a, .pager a, .siblings a {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  min-height: 44px;
+  margin: 0;
+  text-decoration: none;
+  font-weight: 600;
+}
+.trail a:hover, .siblings a:hover, .pager a:hover { text-decoration: underline; }
+.trail svg { width: 18px; }
+.exercise .intro { margin-bottom: 1.45rem; }
+.exercise h1 { font-size: clamp(2rem, 4vw, 3rem); }
+.siblings { display: flex; flex-wrap: wrap; gap: 0 1.25rem; align-items: center; margin-top: .4rem; font-size: .925rem; }
+.siblings strong { color: var(--muted); font-weight: 500; }
+.pager { border-top: 1px solid var(--line); padding-top: 1rem; }
+.pager span { font: .9rem var(--mono); color: var(--muted); }
+.viewer {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+.bar { gap: .4rem; padding: .65rem 1rem; border-bottom: 1px solid var(--line); }
+.views { display: flex; flex-wrap: wrap; gap: .25rem; }
+.bar button {
+  padding: .5rem .85rem;
+  background: none;
+  color: var(--muted);
+  font-size: .94rem;
+}
+.bar button:hover { color: var(--accent); text-decoration: underline; }
+.bar [aria-pressed="true"] { background: var(--soft); color: var(--accent); }
+.observation { padding: .85rem 1.4rem; font-size: .925rem; border-bottom: 1px solid var(--line); }
+.panes { border-radius: 0 0 var(--radius) var(--radius); overflow: hidden; }
+.panes pre {
+  height: clamp(26rem, 64vh, 45rem);
+  padding: 1.3rem 1.5rem;
+  border-radius: 0;
+  overflow: auto;
+  background: #182337;
+  tab-size: 2;
+  white-space: pre-wrap;
+  line-height: 1.65;
+}
+.panes pre:focus-visible { outline-offset: -4px; outline-color: #ffcc79; }
+.panes code { color: #e6f5ed; }
+#tela { background-color: white; }
+#tela iframe {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: clamp(26rem, 64vh, 45rem);
+  border: 0;
+  color-scheme: light;
+}
+#tela iframe:focus-visible { outline-offset: -4px; }
+.fit {
+  display: none;
+  gap: .55rem;
+  align-items: center;
+  padding: .5rem 1rem;
+  color: var(--muted);
+  font-size: .9rem;
+  cursor: pointer;
+}
+.fit input { margin: 0; min-height: 28px; width: 1.1rem; }
+[data-exercise="convite"] .fit { display: flex; }
+#resultado { container-type: inline-size; }
+@container (max-width: 980px) {
+  .fit { display: flex; }
+}
+#operandos { display: flex; flex-wrap: wrap; align-items: end; gap: .85rem; padding: 1rem 1.35rem; }
+#operandos label { flex: 1 1 9rem; max-width: 14rem; font-size: .9rem; font-weight: 600; }
+#aviso { display: block; padding: .85rem 1.35rem; background: var(--soft); color: var(--ink); white-space: pre-wrap; }
+#aviso[data-error] { color: var(--error); background: var(--bg); }
+@media (max-width: 1000px) {
+  .records { grid-template-columns: 1fr; }
+}
+@media (max-width: 680px) {
+  .record { padding: 1rem; gap: .65rem; grid-template-columns: auto 1fr auto; }
+  .record .entry { grid-area: 2 / 1 / 3 / 4; }
+  .record .serial { padding: 0; min-width: 0; background: none; }
+  .record .serial::before { content: "#"; }
+  .record .tag { justify-self: start; }
+  .trail { font-size: .9rem; gap: .35rem; margin: .8rem 0 1rem; }
+  .trail svg { width: 15px; }
+  .bar { padding: .45rem .55rem; }
+  .bar button { padding: .45rem .48rem; font-size: .88rem; }
+  .bar .restart { margin-left: auto; }
+  .observation { padding: .7rem .9rem; }
+  .panes pre { padding: .95rem; font-size: .84rem; }
+  .siblings { gap: .25rem .85rem; }
+  #operandos { padding: .9rem; }
+  #operandos label { flex-basis: 42%; }
+  #operandos button { width: 100%; }
+}

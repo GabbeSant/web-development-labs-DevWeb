@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Imagens e links · Legado · Web Development Labs</title>
+    <meta name="description" content="GIFs locais, links entre páginas e imagens responsivas.">
+    <link rel="icon" type="image/svg+xml" href="../assets/labs.svg">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/atividades.css">
+    <link rel="stylesheet" href="../css/legado.css">
+    <script src="../js/tema.js" defer></script>
+    <script src="../js/legado.js" defer></script>
+  </head>
+  <body class="archive">
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="top">
+      <div class="wrap row">
+        <a class="brand" href="index.html">
+          <img src="../assets/labs.svg" alt="" width="37" height="37">
+          <span>Web Development <b>Labs</b></span>
+        </a>
+        <nav class="versions" aria-label="Versão do laboratório">
+          <a href="../atividades/midia.html?origem=imagens-links">Versão atual</a>
+          <a href="index.html" aria-current="page">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6M3.3 10a9 9 0 1 1 2.1 8M12 7v5l3 2"/></svg>
+            Modo legado
+          </a>
+        </nav>
+        <div class="tools">
+          <a class="author" href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <button type="button" id="tema" aria-label="Tema escuro" aria-pressed="false"><svg class="icon moon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 13A9 9 0 0 1 11 3 9 9 0 1 0 21 13Z"/></svg><svg class="icon sun" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M19 5l-1.5 1.5m-11 11L5 19m12.5-1.5L19 19"/></svg></button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap exercise" id="conteudo" data-exercise="imagens-links">
+      <div class="row trail">
+        <a class="back" href="index.html">← Acervo de aulas</a>
+        <a class="compare" href="../atividades/midia.html?origem=imagens-links">Ver versão atual <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </div>
+      <header class="intro">
+        <div class="meta"><span class="tag html">HTML</span> Código de aula · 100% humano</div>
+        <h1>Imagens e links</h1>
+        <p>GIFs locais, links entre páginas e imagens responsivas.</p>
+        <nav class="siblings" aria-label="Outros exercícios deste tema">
+          <strong>Mesmo tema</strong>
+          <a href="videos.html">Vídeos em HTML</a>
+        </nav>
+      </header>
+      <section class="viewer" aria-label="Visualizador do exercício">
+        <div class="row bar">
+          <div class="views" role="group" aria-label="Exibir resultado ou código">
+            <button type="button" aria-controls="resultado" aria-pressed="true">Prévia</button>
+            <button type="button" aria-controls="html" aria-pressed="false">HTML</button>
+            <button type="button" aria-controls="contato" aria-pressed="false">Contato.html</button>
+            <button type="button" aria-controls="css" aria-pressed="false">CSS</button>
+          </div>
+          <button class="restart" id="reiniciar" type="button">↻ Reiniciar</button>
+        </div>
+        <p class="observation">O link de contatos abre a segunda página do exercício. As mídias externas aparecem como links. O caminho incorreto foi mantido no código.</p>
+        <div class="panes">
+          <div id="resultado">
+            <label class="fit"><input type="checkbox" id="ajustar" checked> Ajustar prévia à tela</label>
+            <output id="aviso" role="status" hidden></output>
+            <div id="tela"></div>
+          </div>
+          <pre id="html" hidden tabindex="0" aria-label="Código de aula · HTML"><code>&lt;!doctype html&gt;
+&lt;html lang="pt-br"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8" /&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;
+    &lt;title&gt;Projetos HTML Images e Links&lt;/title&gt;
+    &lt;link rel="stylesheet" href="css/style.css" /&gt;
+    &lt;!-- Adiciona um ícone na aba de navegação --&gt;
+    &lt;link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon" /&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;!-- Verificar as extensões como LiveServer, Material Icon, ativar o auto-save e Prettier --&gt;
+    &lt;h1&gt;Trabalhar com imagens na página WEB&lt;/h1&gt;
+    &lt;h2&gt;Utilizando imagem em servidor WEB - Internet&lt;/h2&gt;
+    &lt;img
+      src="https://upload.wikimedia.org/wikipedia/commons/0/05/SENAI_logo_2024.png"
+      alt="Logo do SENAI"
+    /&gt;
+    &lt;h2&gt;Utilizando Imagem do Diretório local - images&lt;/h2&gt;
+    &lt;!--  Retornar nívels de pasta ../ retorna um nível de pasta a partir da pasta atual Exemplo: Projeto\Contatos\index.html../ retorna a pasta Projeto --&gt;
+    &lt;!-- Para apontar para a pasta atual/corrente ./ ou busca o item desejado, Exemplo: ./images/figura.jpg ou images/figura.jpg--&gt;
+    &lt;img
+      src="images/vida_de_desenvolvedor_11.gif"
+      alt="Quando o administrador do BANCO DE DADOS entrega a senha do usuário SA!! "
+    /&gt;
+    &lt;!-- Gif da internet --&gt;
+    &lt;h3&gt;Utilizando Gif da Internet - images&lt;/h3&gt;
+    &lt;div class="GifdaInternet"&gt;
+      &lt;img
+        src="https://media.tenor.com/QGvhb6Jj-g8AAAAM/sonic-lowpoly.gif"
+        alt=""
+      /&gt;
+      &lt;img
+        src="https://media1.tenor.com/m/jvM7s2tiUWsAAAAC/rat-spin.gif"
+        alt=""
+      /&gt;
+      &lt;img
+        src="https://media1.tenor.com/m/neNgRm0gatkAAAAC/corinthians-sccp.gif"
+        alt=""
+      /&gt;
+      &lt;img
+        src="https://media.tenor.com/oHvRRTtMB1oAAAAi/oot-backflip.gif"
+        alt=""
+      /&gt;
+    &lt;/div&gt;
+    &lt;h2&gt;Imagem Quebrada&lt;/h2&gt;
+    &lt;img
+      src="images/vida_de_desenvolvedor_CAMINHO ERRADO.gif"
+      alt="Quando o administrador do BANCO DE DADOS entrega a senha do usuário SA!! "
+    /&gt;
+    &lt;h2 style="color: blueviolet"&gt;
+      Ajustando a largura da Imagem por atributo
+    &lt;/h2&gt;
+    &lt;!-- width = largura height altura, quando somente um parâmetro é informado, o navegador TENTA manter a proporção --&gt;
+    &lt;img
+      src="https://media.tenor.com/fN7AQITU1KgAAAAi/angrybirds.gif"
+      alt="Quando o administrador do BANCO DE DADOS entrega a senha do usuário SA!!\o/"
+      width="1000"
+      height="200"
+    /&gt;
+    &lt;iframe
+      width="560"
+      height="315"
+      src="https://www.youtube.com/embed/SLjg9j7w6eg?si=r4YXCw6at6SIP4g3"
+      title="YouTube video player"
+      frameborder="0"
+      allow="
+        accelerometer;
+        autoplay;
+        clipboard-write;
+        encrypted-media;
+        gyroscope;
+        picture-in-picture;
+        web-share;
+      "
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+    &gt;&lt;/iframe&gt;
+    &lt;h2&gt;Utilizando links no HTML&lt;/h2&gt;
+    &lt;a href="contatos/index.html"&gt;Página Contatos Local&lt;/a&gt;
+    &lt;h2&gt;Utilizar imagem com link para abrir a pagina do SENAI&lt;/h2&gt;
+    &lt;a
+      href="https://www.google.com/"
+      &gt;&lt;img src="images/coding.gif" alt=""
+    /&gt;&lt;/a&gt;
+    &lt;script src="js/script.js"&gt;&lt;/script&gt;
+    &lt;!-- O elemento &lt;picture&gt; permite que você exiba imagens diferentes para diferentes de acordo com o elemento &lt;source&gt; configurado dentro dele. srcset define o caminho da imagem a ser exibida. media atributo que define qual imagem deve ser utilizada de acordo com a largura. --&gt;
+    &lt;!-- Utilizando a tag media, para responder e trocar a imagem, de acordo com a largura do dispositivo --&gt;
+    &lt;h2&gt;Troca Imagem de acordo com a largura do dispositivo&lt;/h2&gt;
+    &lt;picture&gt;
+        &lt;!-- Mostra imagem qunado largura do dispositivo for menor que 650px --&gt;
+        &lt;source media="(min-width:650px)" srcset="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExY2FnY3AxaGUwZXhsaWJxNDFzdHR6NnFubnh0eG8zamEwcmpqenN5cCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o6fJ42Ud1rylg4eTS/giphy.gif"&gt;
+        &lt;!-- imagem padrão do picture --&gt;
+        &lt;img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZHRzOXN3Z3k1ZjFkemg3bHhvaHBpcHBjZzBvenU5Yms5a2tlazV2cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/YTtqB2j5EN7IA/giphy.gif" alt=""&gt;
+    &lt;/picture&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+          <pre id="contato" hidden tabindex="0" aria-label="Código de aula · Contato.html"><code>&lt;!doctype html&gt;
+&lt;html lang="pt-BR"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8" /&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;
+    &lt;title&gt;Contato&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Contatos!!!!&lt;/h1&gt;
+    &lt;!-- Link página Externa - INTERNET -em uma nova aba com o Target= blank--&gt;
+    &lt;h2&gt;Utilizando links no HTML&lt;/h2&gt;
+    &lt;a href="https://www.sp.senai.br/" target="_blank"&gt;PÁGINA SENAI&lt;/a&gt;
+    &lt;!-- Link para página INTERNA --&gt;
+    &lt;h2&gt;Utilizando link para página local&lt;/h2&gt;
+    &lt;a href="../index.html"&gt;Página Contatos Local&lt;/a&gt;
+   
+  &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+          <pre id="css" hidden tabindex="0" aria-label="Código de aula · CSS"><code>* {
+    margin: 0;
+    border: 0;
+    padding: 0;
+    background-color: #171717;
+    color: #FAFAFA;
+    text-align: center;
+}
+.GifdaInternet {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 50px;
+}
+h1, h2, h3 {
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+img {
+    padding: 10px;
+}</code></pre>
+        </div>
+      </section>
+      <p class="provenance">O código da aula foi escrito sem IA. A navegação e o visualizador foram criados depois, com apoio de IA. <a href="../atividades/midia.html?origem=imagens-links">Comparar com Imagens e links</a>.</p>
+      <nav class="pager row" aria-label="Navegar pelo acervo">
+        <a href="empresa-ads.html">← Anterior</a>
+        <span>04 / 22</span>
+        <a href="tabelas.html">Próximo →</a>
+      </nav>
+    </main>
+    <footer class="wrap row">
+      <span>ADS · Faculdade SENAI</span>
+      <a href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cinco desafios de Flexbox · Legado · Web Development Labs</title>
+    <meta name="description" content="Ordem, proporção e posição individual dos elementos.">
+    <link rel="icon" type="image/svg+xml" href="../assets/labs.svg">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/atividades.css">
+    <link rel="stylesheet" href="../css/legado.css">
+    <script src="../js/tema.js" defer></script>
+    <script src="../js/legado.js" defer></script>
+  </head>
+  <body class="archive">
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="top">
+      <div class="wrap row">
+        <a class="brand" href="index.html">
+          <img src="../assets/labs.svg" alt="" width="37" height="37">
+          <span>Web Development <b>Labs</b></span>
+        </a>
+        <nav class="versions" aria-label="Versão do laboratório">
+          <a href="../atividades/flexbox.html?origem=desafio-flexbox">Versão atual</a>
+          <a href="index.html" aria-current="page">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6M3.3 10a9 9 0 1 1 2.1 8M12 7v5l3 2"/></svg>
+            Modo legado
+          </a>
+        </nav>
+        <div class="tools">
+          <a class="author" href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <button type="button" id="tema" aria-label="Tema escuro" aria-pressed="false"><svg class="icon moon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 13A9 9 0 0 1 11 3 9 9 0 1 0 21 13Z"/></svg><svg class="icon sun" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M19 5l-1.5 1.5m-11 11L5 19m12.5-1.5L19 19"/></svg></button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap exercise" id="conteudo" data-exercise="desafio-flexbox">
+      <div class="row trail">
+        <a class="back" href="index.html">← Acervo de aulas</a>
+        <a class="compare" href="../atividades/flexbox.html?origem=desafio-flexbox">Ver versão atual <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </div>
+      <header class="intro">
+        <div class="meta"><span class="tag css">CSS</span> Código de aula · 100% humano</div>
+        <h1>Cinco desafios de Flexbox</h1>
+        <p>Ordem, proporção e posição individual dos elementos.</p>
+        <nav class="siblings" aria-label="Outros exercícios deste tema">
+          <strong>Mesmo tema</strong>
+          <a href="flexbox.html">Primeiros layouts flexíveis</a>
+        </nav>
+      </header>
+      <section class="viewer" aria-label="Visualizador do exercício">
+        <div class="row bar">
+          <div class="views" role="group" aria-label="Exibir resultado ou código">
+            <button type="button" aria-controls="resultado" aria-pressed="true">Prévia</button>
+            <button type="button" aria-controls="html" aria-pressed="false">HTML</button>
+            <button type="button" aria-controls="css" aria-pressed="false">CSS</button>
+          </div>
+          <button class="restart" id="reiniciar" type="button">↻ Reiniciar</button>
+        </div>
+        <div class="panes">
+          <div id="resultado">
+            <label class="fit"><input type="checkbox" id="ajustar" checked> Ajustar prévia à tela</label>
+            <output id="aviso" role="status" hidden></output>
+            <div id="tela"></div>
+          </div>
+          <pre id="html" hidden tabindex="0" aria-label="Código de aula · HTML"><code>&lt;!doctype html&gt;
+&lt;html lang="pt-br"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8" /&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;
+    &lt;title&gt;Desafio FlexBox&lt;/title&gt;
+    &lt;link rel="stylesheet" href="css/style.css" /&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+
+    &lt;h1&gt;Prática com Flexbox&lt;/h1&gt;
+
+    &lt;div class="desafio"&gt;
+      &lt;h1&gt;DESAFIO 1&lt;/h1&gt;
+      &lt;div id="flexcontainer01"&gt;
+        &lt;div&gt;item 1&lt;/div&gt;
+        &lt;div&gt;item 2&lt;/div&gt;
+        &lt;div&gt;item 3&lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;div class="desafio"&gt;
+      &lt;h1&gt;DESAFIO 2&lt;/h1&gt;
+      &lt;div id="flexcontainer02"&gt;
+        &lt;div&gt;item 1&lt;/div&gt;
+        &lt;div&gt;item 2&lt;/div&gt;
+        &lt;div&gt;item 3&lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;div class="desafio"&gt;
+      &lt;h1&gt;DESAFIO 3&lt;/h1&gt;
+      &lt;div id="flexcontainer03"&gt;
+        &lt;div style="flex: 7; flex-basis: 400px;"&gt;item 1&lt;/div&gt;
+        &lt;div style="flex: 7; flex-basis: 400px;"&gt;item 2&lt;/div&gt;
+        &lt;div style="flex: 7; flex-basis: 400px;"&gt;item 3&lt;/div&gt;
+        &lt;div style="flex: 5;"&gt;item 4&lt;/div&gt;
+        &lt;div style="flex: 5"&gt;item 5&lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;div class="desafio"&gt;
+      &lt;h1&gt;DESAFIO 4&lt;/h1&gt;
+      &lt;div id="flexcontainer04"&gt;
+        &lt;div style="flex: 3;"&gt;item 1&lt;/div&gt;
+        &lt;div style="flex: 5;"&gt;item 2&lt;/div&gt;
+        &lt;div style="flex: 1;"&gt;item 3&lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;div class="desafio"&gt;
+      &lt;h1&gt;DESAFIO 5&lt;/h1&gt;
+      &lt;div id="flexcontainer05"&gt;
+        &lt;div style="order: 3; align-self: flex-end;"&gt;item 1&lt;/div&gt;
+        &lt;div style="order:1; align-self: center;"&gt;item 2&lt;/div&gt;
+        &lt;div style="order:2; align-self: flex-start;"&gt;item 3&lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;script src="js/script.js"&gt;&lt;/script&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+          <pre id="css" hidden tabindex="0" aria-label="Código de aula · CSS"><code>* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h1 {
+    text-align: center;
+    margin: 50px 0px;
+}
+.desafio {
+    border: 2px solid blue;
+    border-radius: 5px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    padding: 5%;
+    margin: 5% 5%;
+}
+.desafio&gt;div {
+    background-color: rgb(204, 204, 204);
+    border-radius: 5px;
+}
+#flexcontainer01&gt;div, #flexcontainer02&gt;div, #flexcontainer03&gt;div, #flexcontainer04&gt;div, #flexcontainer05&gt;div{
+    font-size: 30px;
+    padding: 20px;
+    margin: 50px;
+    background-color: blue;
+    border-radius: 5px;
+    color: white;
+}
+#flexcontainer01 {
+    display: flex;
+    justify-content: space-between;
+}
+#flexcontainer02 {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: flex-end;
+}
+#flexcontainer03 {
+    display: flex;
+}
+#flexcontainer03&gt;div {
+    width: 300px;
+}
+#flexcontainer03 {
+    display: flex;
+    /* Direção/Tipo de layout flex */
+    flex-direction: row;
+    /* Permite configurar a direção e quebra de elemento com um único atributo */
+    flex-wrap: wrap;
+    /* Permite configurar */
+    flex-flow: row wrap;
+}
+#flexcontainer04{
+    display: flex;
+    height: 300px;
+}
+#flexcontainer05{
+    display: flex;
+    height: 400px;
+    justify-content: space-between;
+}</code></pre>
+        </div>
+      </section>
+      <p class="provenance">O código da aula foi escrito sem IA. A navegação e o visualizador foram criados depois, com apoio de IA. <a href="../atividades/flexbox.html?origem=desafio-flexbox">Comparar com Flexbox na prática</a>.</p>
+      <nav class="pager row" aria-label="Navegar pelo acervo">
+        <a href="flexbox.html">← Anterior</a>
+        <span>16 / 22</span>
+        <a href="introducao-js.html">Próximo →</a>
+      </nav>
+    </main>
+    <footer class="wrap row">
+      <span>ADS · Faculdade SENAI</span>
+      <a href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </footer>
+  </body>
+</html>

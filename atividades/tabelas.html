@@ -8,6 +8,7 @@
     <link rel="icon" type="image/svg+xml" href="../assets/labs.svg">
     <link rel="stylesheet" href="../css/base.css">
     <link rel="stylesheet" href="../css/atividades.css">
+    <script src="../js/versoes.js" defer></script>
     <script src="../js/tema.js" defer></script>
     <script src="../js/tabelas.js" defer></script>
   </head>
@@ -19,6 +20,13 @@
           <img src="../assets/labs.svg" alt="" width="37" height="37">
           <span>Web Development <b>Labs</b></span>
         </a>
+        <nav class="versions" data-origins="tabelas" aria-label="Versão do laboratório">
+          <a href="tabelas.html" aria-current="page">Versão atual</a>
+          <a href="../legado/tabelas.html">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6M3.3 10a9 9 0 1 1 2.1 8M12 7v5l3 2"/></svg>
+            Modo legado
+          </a>
+        </nav>
         <div class="tools">
           <a class="author" href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
           <button type="button" id="tema" aria-label="Tema escuro" aria-pressed="false"><svg class="icon moon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 13A9 9 0 0 1 11 3 9 9 0 1 0 21 13Z"/></svg><svg class="icon sun" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M19 5l-1.5 1.5m-11 11L5 19m12.5-1.5L19 19"/></svg></button>

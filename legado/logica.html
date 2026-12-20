@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Seis desafios de lógica · Legado · Web Development Labs</title>
+    <meta name="description" content="Arrays, desconto, operador ternário, condições e escala semanal.">
+    <link rel="icon" type="image/svg+xml" href="../assets/labs.svg">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/atividades.css">
+    <link rel="stylesheet" href="../css/legado.css">
+    <script src="../js/tema.js" defer></script>
+    <script src="../js/legado.js" defer></script>
+  </head>
+  <body class="archive">
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="top">
+      <div class="wrap row">
+        <a class="brand" href="index.html">
+          <img src="../assets/labs.svg" alt="" width="37" height="37">
+          <span>Web Development <b>Labs</b></span>
+        </a>
+        <nav class="versions" aria-label="Versão do laboratório">
+          <a href="../atividades/logica.html?origem=logica">Versão atual</a>
+          <a href="index.html" aria-current="page">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6M3.3 10a9 9 0 1 1 2.1 8M12 7v5l3 2"/></svg>
+            Modo legado
+          </a>
+        </nav>
+        <div class="tools">
+          <a class="author" href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+          <button type="button" id="tema" aria-label="Tema escuro" aria-pressed="false"><svg class="icon moon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M21 13A9 9 0 0 1 11 3 9 9 0 1 0 21 13Z"/></svg><svg class="icon sun" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M19 5l-1.5 1.5m-11 11L5 19m12.5-1.5L19 19"/></svg></button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap exercise" id="conteudo" data-exercise="logica">
+      <div class="row trail">
+        <a class="back" href="index.html">← Acervo de aulas</a>
+        <a class="compare" href="../atividades/logica.html?origem=logica">Ver versão atual <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </div>
+      <header class="intro">
+        <div class="meta"><span class="tag javascript">JavaScript</span> Código de aula · 100% humano</div>
+        <h1>Seis desafios de lógica</h1>
+        <p>Arrays, desconto, operador ternário, condições e escala semanal.</p>
+      </header>
+      <section class="viewer" aria-label="Visualizador do exercício">
+        <div class="row bar">
+          <div class="views" role="group" aria-label="Exibir resultado ou código">
+            <button type="button" aria-controls="resultado" aria-pressed="true">Prévia</button>
+            <button type="button" aria-controls="html" aria-pressed="false">HTML</button>
+            <button type="button" aria-controls="css" aria-pressed="false">CSS</button>
+            <button type="button" aria-controls="js" aria-pressed="false">JS</button>
+          </div>
+          <button class="restart" id="reiniciar" type="button">↻ Reiniciar</button>
+        </div>
+        <p class="observation">O nome usado no registro funcional foi substituído por um exemplo fictício.</p>
+        <div class="panes">
+          <div id="resultado">
+            <label class="fit"><input type="checkbox" id="ajustar" checked> Ajustar prévia à tela</label>
+            <output id="aviso" role="status" hidden></output>
+            <div id="tela"></div>
+          </div>
+          <pre id="html" hidden tabindex="0" aria-label="Código de aula · HTML"><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="pt-br"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8" /&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;
+    &lt;title&gt;Manipulação de Array Desafio 1&lt;/title&gt;
+    &lt;link rel="stylesheet" href="css/style.css" /&gt;
+    &lt;link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon" /&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;RELATÓRIO TÉCNICO: RESOLUÇÃO DE DESAFIOS DE PROGRAMAÇÃO&lt;/h1&gt;
+    &lt;hr /&gt;
+    &lt;div class="container"&gt;
+      &lt;h2&gt;MÓDULO 1: GESTÃO DE VARIÁVEIS E ESTRUTURAS&lt;/h2&gt;
+      &lt;div class="desafio"&gt;
+        &lt;h3&gt;Desafio 1: Mutabilidade de Estruturas Constantes&lt;/h3&gt;
+        &lt;p id="desafio01"&gt;
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nulla
+          consequatur ducimus aspernatur excepturi, corrupti quibusdam maiores
+          obcaecati quas dolores laborum hic corporis inventore animi quae? Eius
+          ea quasi impedit? Blanditiis?
+        &lt;/p&gt;
+      &lt;/div&gt;
+      &lt;div class="desafio"&gt;
+        &lt;h3&gt;Desafio 2: Convenção de Nomenclatura e Escopo&lt;/h3&gt;
+        &lt;p id="desafio02"&gt;
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nulla
+          consequatur ducimus aspernatur excepturi, corrupti quibusdam maiores
+          obcaecati quas dolores laborum hic corporis inventore animi quae? Eius
+          ea quasi impedit? Blanditiis?
+        &lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class="container"&gt;
+      &lt;h2&gt;MÓDULO 2: OPERAÇÕES ARITMÉTICAS E ATRIBUIÇÕES&lt;/h2&gt;
+      &lt;div class="desafio"&gt;
+        &lt;h3&gt;Desafio 3: Saneamento de Dados e Atribuição Composta&lt;/h3&gt;
+        &lt;p id="desafio03"&gt;
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nulla
+          consequatur ducimus aspernatur excepturi, corrupti quibusdam maiores
+          obcaecati quas dolores laborum hic corporis inventore animi quae? Eius
+          ea quasi impedit? Blanditiis?
+        &lt;/p&gt;
+      &lt;/div&gt;
+      &lt;div class="desafio"&gt;
+        &lt;h3&gt;Desafio 4: Avaliação de Margem via Operador Ternário&lt;/h3&gt;
+        &lt;p id="desafio04"&gt;
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nulla
+          consequatur ducimus aspernatur excepturi, corrupti quibusdam maiores
+          obcaecati quas dolores laborum hic corporis inventore animi quae? Eius
+          ea quasi impedit? Blanditiis?
+        &lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class="container"&gt;
+      &lt;h2&gt;MÓDULO 3: CONTROLE DE FLUXO E DECISÃO&lt;/h2&gt;
+      &lt;div class="desafio"&gt;
+        &lt;h3&gt;Desafio 5: Classificação Hierárquica via (if/else if)&lt;/h3&gt;
+        &lt;p id="desafio05"&gt;
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nulla
+          consequatur ducimus aspernatur excepturi, corrupti quibusdam maiores
+          obcaecati quas dolores laborum hic corporis inventore animi quae? Eius
+          ea quasi impedit? Blanditiis?
+        &lt;/p&gt;
+      &lt;/div&gt;
+      &lt;div class="desafio"&gt;
+        &lt;h3&gt;Desafio 6: Agrupamento de Casos via switch&lt;/h3&gt;
+        &lt;p id="desafio06"&gt;
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nulla
+          consequatur ducimus aspernatur excepturi, corrupti quibusdam maiores
+          obcaecati quas dolores laborum hic corporis inventore animi quae? Eius
+          ea quasi impedit? Blanditiis?
+        &lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;script src="js/script.js"&gt;&lt;/script&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+          <pre id="css" hidden tabindex="0" aria-label="Código de aula · CSS"><code>* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  margin: 1%;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+h1 {
+  margin: 50px 0px;
+}
+h2 {
+  color: #003d66;
+}
+h3 {
+  margin: 10px 0px;
+}
+.container {
+  margin: 50px 0px;
+}
+.desafio {
+  padding: 10px 20px;
+  margin: 50px 50px;
+  border-left: 5px solid #113e70;
+}
+p {
+  background-color: #f0f0f0;
+  border: 1px solid #e0e0e0;
+  padding: 20px;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+</code></pre>
+          <pre id="js" hidden tabindex="0" aria-label="Código de aula · JS"><code>// Desafio 01
+const departamentos = ["Administração", "Vendas", "Logística"];
+
+departamentos.splice(0, 1, "Diretoria");
+departamentos.push("Recursos Humanos");
+
+document.getElementById("desafio01").innerHTML =
+  "Estrutura Final: [" +
+  departamentos.join(" ") +
+  "]&lt;br&gt;" +
+  "Tipo Primitivo do Objeto: " +
+  typeof departamentos;
+
+// Desafio 02
+let nome = "Pessoa A";
+let cargo = "Analista de Compliance Sênior";
+let ano = 2024;
+
+document.getElementById("desafio02").innerHTML =
+  "Registro Funcional Interno:&lt;br&gt;" +
+  "Colaborador(a) " +
+  nome +
+  " alocado(a) no cargo de " +
+  cargo +
+  ", admitido(a) no ciclo operacional de " +
+  ano +
+  ".";
+
+// Desafio 03
+const Bruta = " R$ 4500.80px ";
+
+let valor = parseFloat(Bruta.replace("R$", "").replace("px", "").trim());
+
+valor = valor * 0.85;
+
+document.getElementById("desafio03").innerHTML =
+  "Entrada Bruta: '" +
+  Bruta +
+  "'&lt;br&gt;" +
+  "Montante Líquido Processado: R$ " +
+  valor.toFixed(2);
+
+// Desafio 04
+let status = valor &gt; 4000 ? "Acima do Limite" : "Dentro do Limite";
+
+document.getElementById("desafio04").innerHTML =
+  "Indicador Financeiro: " +
+  status +
+  "&lt;br&gt;" +
+  "Referência de Auditoria: Base limite fixa em R$ 4000.00";
+
+// Desafio 05
+let nota = 72;
+let classificacao;
+
+if (nota &lt; 50) {
+  classificacao = "Risco Crítico";
+} else if (nota &lt; 75) {
+  classificacao = "Risco Moderado";
+} else {
+  classificacao = "Em Conformidade";
+}
+
+document.getElementById("desafio05").innerHTML =
+  "Pontuação da Auditoria Obtida: " +
+  nota +
+  " pontos.&lt;br&gt;" +
+  "Parecer do Sistema: " +
+  classificacao;
+
+// Desafio 06
+let dia = new Date().getDay(); // get day, retorna os dias em numeros, como 0-domingo, 1-segundo e etc.
+let operacao;
+
+switch (dia) {
+  case 1: //segunda
+  case 2: //terça
+  case 3: // quarta
+    operacao = "Operação Regular";
+    break;
+  //esses blocos unicos
+  case 4: // quinta
+  case 5: // sexta
+    operacao = "Fase de Fechamento";
+    break; // para o switch case caso a condicional seja efetivada
+
+  case 0: //domingo
+  case 6: // sábado
+    operacao = "Plantão / Recesso";
+    break;
+}
+
+document.getElementById("desafio06").innerHTML =
+  "Identificador Temporal do Dia: " +
+  dia +
+  "&lt;br&gt;" +
+  "Regime de Escala Atual: " +
+  operacao;
+</code></pre>
+        </div>
+      </section>
+      <p class="provenance">O código da aula foi escrito sem IA. A navegação e o visualizador foram criados depois, com apoio de IA. <a href="../atividades/logica.html?origem=logica">Comparar com Lógica e decisões</a>.</p>
+      <nav class="pager row" aria-label="Navegar pelo acervo">
+        <a href="lacos-completo.html">← Anterior</a>
+        <span>20 / 22</span>
+        <a href="convite.html">Próximo →</a>
+      </nav>
+    </main>
+    <footer class="wrap row">
+      <span>ADS · Faculdade SENAI</span>
+      <a href="https://github.com/GabbeSant" rel="author">Gabriel Santoni Espindola <svg class="icon arrow" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </footer>
+  </body>
+</html>
